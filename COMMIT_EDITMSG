@@ -1,9 +1,9 @@
-Improve sidebar layout and bottom navigation for mobile viewing
+Update Streamlit sidebar to display white background in light mode
 
-Update CSS for the bottom navigation bar to correctly display on mobile devices and ensure content does not overlap.
+Update CSS styling in `pages/1_📊_Dashboard.py` to ensure the Streamlit sidebar has a white background when the application is in light mode.
 
 Replit-Commit-Author: Agent
-Replit-Commit-Session-Id: 87aec881-9d07-48a9-86d5-321070fed64a
+Replit-Commit-Session-Id: af18d441-ce37-4a46-93ba-ec2f1ea624af
 Replit-Commit-Checkpoint-Type: full_checkpoint
-Replit-Commit-Event-Id: 77e762db-cad0-4817-8c57-42447d404ab2
-Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/6a080cce-05dc-4213-bdbd-cfbcba89baec/87aec881-9d07-48a9-86d5-321070fed64a/BwmuPEG
+Replit-Commit-Event-Id: 6014fab0-deff-40e6-ad56-be3da65dec92
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/ef99b69a-2947-4fee-9cc9-b1e533f6b984/af18d441-ce37-4a46-93ba-ec2f1ea624af/DSphOWJ

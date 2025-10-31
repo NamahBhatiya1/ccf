@@ -5,11 +5,14 @@
 This is a Streamlit-based web application designed to help users explore and select culinary courses. The application provides an interactive interface for browsing culinary education paths and maintaining favorites. The system is built with Python and Streamlit, featuring a modern dark purple/black theme with responsive design supporting mobile, tablet, and desktop devices.
 
 **Latest Update (October 30, 2025)**: 
-- **Fixed sidebar layout issues in portrait mode** - sidebar now properly overlays content without causing horizontal scrolling
-- **Improved mobile responsiveness** - sidebar uses fixed positioning with proper z-index management for both mobile (≤480px) and tablet (≤768px) devices
-- Sidebar now slides in from the left as an overlay instead of pushing content
-- Added dark background (#1a1a2e) to sidebar for better visibility in portrait mode
-- Enhanced touch-friendly navigation with proper button sizing (min 44-48px height)
+- **Major Code Optimization**: Refactored 910-line monolithic app.py into modular structure (52% code reduction in main file)
+  - Created `data.py` for all course/college data (115 lines)
+  - Created `database.py` with optimized connection caching and health checking (130 lines)
+  - Created `styles.py` for all CSS styling (244 lines)
+  - Reduced `app.py` to clean UI logic only (439 lines)
+- **Database Layer Improvements**: Implemented smart connection caching with automatic health checks and reconnection
+- **Theme Configuration**: Added centralized `.streamlit/config.toml` for easier theme management
+- Fixed sidebar display in light mode with white background and proper text contrast
 
 **Previous Update (October 28, 2025)**: 
 - Filter persistence now fully implemented using URL query parameters - all filters save across page navigation
